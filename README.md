@@ -7,7 +7,6 @@ https://t.me/pingwin010
 
 #testing new version
 ### updates
-
 tiktok x-ladon, tiktok x-argus, tiktok x-gorgon, tiktok x-khronos, tiktok device register, tiktok api
 # TikTok Private API
 
